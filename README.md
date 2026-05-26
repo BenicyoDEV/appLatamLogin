@@ -3,7 +3,7 @@
 Projeto desenvolvido durante as aulas da **ETEC de Poá**, com foco nos estudos de **React Native** e desenvolvimento mobile.  
 A aplicação recria a tela de login da **LATAM**, utilizando componentes básicos e organização visual inspirada no aplicativo original.
 
-**📅 Data de produção: 2026**
+**📅 Data de produção:** Maio de 2026
 
 ---
 
