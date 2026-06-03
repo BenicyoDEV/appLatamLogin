@@ -44,4 +44,4 @@ Durante o desenvolvimento foram aplicados conceitos como:
 
 - ---
 
-**🏫 Instituição:** ETEC de Poá — Curso de Desenvolvimento de Sistemas  
+**🏫 Instituição:** ETEC de Poá — Curso de Desenvolvimento de Sistemas, 2º ano
